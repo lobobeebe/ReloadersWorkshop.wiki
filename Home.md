@@ -6,3 +6,6 @@ Reloader's WorkShop is a comprehensive stand-alone Windows application that will
 
 ~~Getting your own copy of Reloader's WorkShop is easy! You can download a 30-day free trial on our Downloads Page. If you like what you see, you can purchase an Activation Key for just $15.95 USD!. See the Purchase Page for instructions. You can also see it in action on our Video Tutorials Page.~~
 
+[Features](https://github.com/lobobeebe/ReloadersWorkshop/wiki/Features)
+
+[Video Tutorials](https://github.com/lobobeebe/ReloadersWorkshop/wiki/Video_Tutorials)
