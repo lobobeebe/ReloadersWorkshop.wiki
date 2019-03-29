@@ -15,6 +15,7 @@ Here are just some of the features
 * Print detailed inventory reports, cost analysis reports, even shopping lists to take with you to the gun shop or gun shows!
 
 This is the Supplies Tab where you can see all of the bullets, powders, cases, or primers in your database.
+
 <img src="https://github.com/lobobeebe/ReloadersWorkshop/raw/Documentation/Documentation/Images/SuppliesTab.png" width="512">
 
 ### Load Database
